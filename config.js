@@ -1,4 +1,4 @@
 const CONFIG = {
-    USERNAME: 'kiruba',
+    USERNAME: 'venki',
     PASSWORD: 'password123'
 };
